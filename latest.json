@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Начальная версия",
+  "pub_date": "2026-11-26T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": ""
+    }
+  }
+}
