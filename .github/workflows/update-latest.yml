@@ -1,0 +1,43 @@
+name: Update latest.json
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  update-latest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download latest.json from release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          echo "Release tag: $TAG"
+          gh release download "$TAG" \
+            --repo "${{ github.repository }}" \
+            --pattern "latest.json" \
+            --output latest.json
+          echo "--- latest.json content ---"
+          cat latest.json
+          echo "---------------------------"
+
+      - name: Commit and push to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add latest.json
+          if git diff --staged --quiet; then
+            echo "No changes to latest.json"
+            exit 0
+          fi
+          git commit -m "chore: update latest.json for ${{ github.event.release.tag_name }}"
+          git push origin main
