@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "Начальная версия",
-  "pub_date": "2026-11-26T00:00:00Z",
+  "version": "1.0.0",
+  "notes": "Release 1.0.0",
+  "pub_date": "2026-12-12T18:54:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "",
-      "url": ""
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXbmZvZGs0WkRvNHA0T0NLZjQ0ckNQTHhyUElYL0xFWUg0VTJ6ZmRGN2lxTnZmcDRPd1JqVENNWGY2Uks1bjRlQTNEYy9rOXI0d0x5UnhtekV1cjRLbWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxNjQ0CWZpbGU6Qml0S2lkV2VEbyDQoOKAndCg0ZXQoNGX0KDRldCgwrvQoNCF0KDRkdCh4oCa0KDCtdCgwrvQodCK0KDQhdCh4oC50KDCtSDQoNGR0KDQhdCh0IPQoeKAmtCh0ILQodGT0KDRlNCh4oCg0KDRkdCg0ZFfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkhYOG1uOFVyL0FzSGUrd2E5a1VuUWNrZG9hQk1mY0RrbThiR2o1NmNuaXNxak1QS205OWt4ejZVU2RBK1J2TXlMelcremx6T2dlZlBYYmtRQ2srT0RBPT0K",
+      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.0/BitKidWeDo%20%D0%A0%E2%80%9D%D0%A0%D1%95%D0%A0%D1%97%D0%A0%D1%95%D0%A0%C2%BB%D0%A0%D0%85%D0%A0%D1%91%D0%A1%E2%80%9A%D0%A0%C2%B5%D0%A0%C2%BB%D0%A1%D0%8A%D0%A0%D0%85%D0%A1%E2%80%B9%D0%A0%C2%B5%20%D0%A0%D1%91%D0%A0%D0%85%D0%A1%D0%83%D0%A1%E2%80%9A%D0%A1%D0%82%D0%A1%D1%93%D0%A0%D1%94%D0%A1%E2%80%A0%D0%A0%D1%91%D0%A0%D1%91_1.0.0_x64-setup.exe"
     }
   }
 }
