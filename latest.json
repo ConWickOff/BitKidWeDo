@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "Release 1.0.0",
-  "pub_date": "2026-12-12T20:35:57Z",
+  "version": "1.0.1",
+  "notes": "Release 1.0.1",
+  "pub_date": "2026-12-12T20:58:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXbmJOVzZZcjhIQzJjQlRVRzNaOWk2dFhTMHUvQTM0a1VPbXpCVk50aXYvM3c0NktrNWwxOS8rSk9nVk5Fc25MRHhqSUlGOVY5eUJGS3c5TjRDeDNHcWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA3NzU1CWZpbGU6Qml0S2lkV2VEb18xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKUmYwVHFveHUvOCtya1ZWVXdjRjdnT05FRFZvU2x3ZnRBUUNISkhLc1VyOVE3dHphWkZpZ2J3VWZxS0ZTaHRrbVJDdTZ4OG44OFpab2VnMG5lbEFmQ1E9PQo=",
-      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.0/BitKidWeDo_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXblNGZmNKYUdTdU9xZVFDOXJQSURweUJnSlp2OUJCQmZtUmhSU2dXNUV4NHZEaHk4VkIwckg3M3hKdlZoWGFMLyszWHBBSUhXK1RIQ0M1eVlZVEpDU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA5MTIwCWZpbGU6Qml0S2lkV2VEb18xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKbHdpSkRtZjNpVjNXZlF2VVQ0VlJTR1FGc0RxWHZaSy9xZ0pVUC9yd2ZqT0ZSaHN1NXErSTRreFBDNzhJSlAyRXRWUS9uTTFpVjhwdkp0SGx2NHY1QWc9PQo=",
+      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.1/BitKidWeDo_1.0.0_x64-setup.exe"
     }
   }
 }
