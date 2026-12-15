@@ -1,30 +1,45 @@
-{
-    "version": "1.0.0",
-    "pub_date": "2026-12-15T10:00:00Z",
-    "notes": "Новая инструкция X, удалена устаревшая Y",
-    "order": {
-      "folders": ["Легкие-1", "Легкие-2", "Средние", "Сложные"],
-      "items": {
-        "Легкие-1": ["intro", "setup", "advanced"],
-        "Легкие-2": ["safety", "exam"]
-      },
-      "excludedLinear": []
-    },
-    "folders": {
-      "Легкие-1": {
-        "hash": "sha256:abc123...",
-        "totalSize": 1900000000,
-        "parts": [
-          { "url": "https://github.com/.../Легкие-1.zip.001", "hash": "sha256:...", "size": 1800000000 },
-          { "url": "https://github.com/.../Легкие-1.zip.002", "hash": "sha256:...", "size": 100000000 }
-        ]
-      },
-      "Средние": {
-        "hash": "sha256:def456...",
-        "totalSize": 500000000,
-        "parts": [
-          { "url": "https://github.com/.../Средние.zip", "hash": "sha256:...", "size": 500000000 }
-        ]
-      }
-    }
-  }
+﻿{
+    "folders":  {
+                    "TestFolder":  {
+                                       "parts":  [
+                                                     {
+                                                         "size":  39714197,
+                                                         "url":  "https://github.com/ConWickOff/BitKidWeDo/releases/download/content-v0.0.1/TestFolder.zip.001",
+                                                         "hash":  "sha256:26e29a54a3f1d43e66005d2ae11f4db92aad5a4ebf727d604aebfc52e1e0cf25"
+                                                     }
+                                                 ],
+                                       "hash":  "sha256:26e29a54a3f1d43e66005d2ae11f4db92aad5a4ebf727d604aebfc52e1e0cf25",
+                                       "totalSize":  39714197
+                                   }
+                },
+    "pub_date":  "2026-12-15T23:56:11Z",
+    "version":  "0.0.1",
+    "order":  {
+                  "excludedLinear":  [
+
+                                     ],
+                  "folders":  [
+                                  "TestFolder"
+                              ],
+                  "items":  {
+                                "TestFolder":  [
+                                                   "aeroplan-308",
+                                                   "android-363",
+                                                   "avtobus-270",
+                                                   "avtobus-272",
+                                                   "avtomobil-289",
+                                                   "avtomobil-gelik-425"
+                                               ],
+                                "Легкие-2":  [
+                                                 "safety",
+                                                 "exam"
+                                             ],
+                                "Легкие-1":  [
+                                                 "intro",
+                                                 "setup",
+                                                 "advanced"
+                                             ]
+                            }
+              },
+    "notes":  "test content release"
+}
