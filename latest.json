@@ -1,17 +1,16 @@
 {
-    "version":  "1.0.6",
-    "notes":  "Release 1.0.6",
-    "pub_date":  "2026-12-22T20:42:16Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXbmNPV0Y0aGR4OW9xT1NpNGgrWVV4bWZXb2tsU05YcURRNVBlcThPVjZ0VlNmVWZ4OWZ0UHdpd0thS0VDblN1TTQwbFI4Mll4Y0xuVUd4em5kbFJxSkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcyMTM1CWZpbGU6Qml0S2lkV2VEb18xLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKcDNsUVJya0t0c084dmE4emJMb0ZmWnBtVUh1cjM0U21OblJURGZ2eHRSSzJrNGF4dlhET2FTQjVLaCtSN3RVaS91K2tmaTU5enZoa2xIWFV3Q1BpQlE9PQo=",
-                                             "url":  "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.6/BitKidWeDo_1.0.6_x64-setup.exe"
-                                         }
-                  },
-    "android":  {
-                    "version":  "1.0.8",
-                    "url":  "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.8/BitKidWeDo_1.0.8_universal.apk",
-                    "size":  36543217,
-                    "sha256":  "4a7774f434abc965195cd61401773acf9d118b3a3b405e58127ae549c8aa32cc"
-                }
+  "version": "1.0.9",
+  "pub_date": "2026-12-23T22:05:33Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXblU5RU14anZ3MmhEdGFLZHB3dDdzdmlPVzEwQ2hnWThWV0NxK2puSDlkMzF1eWlvSmhxMEdCRFZqdVRTUGthczBqakUxc2NzMWJvRndFVWg2UFM1VEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNTI0CWZpbGU6Qml0S2lkV2VEb18xLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkKL2RUTTM2VG5wOW5jQ1ZIcTIwL3VBT2tpdnQ1WXl6SXJZWnRaR1J6dzg3NEx2ZWZOT3JKZ0ZNK2lCU0Z6RzdhcDFvcm5oazBYOE1QOHg1eHg5THNOQmc9PQo=",
+      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.9/BitKidWeDo_1.0.9_x64-setup.exe"
+    }
+  },
+  "android": {
+    "version": "1.0.9",
+    "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.9/BitKidWeDo_1.0.9_universal.apk",
+    "size": 36108565,
+    "sha256": "95e5272352045645f692e15120e72d78ec79eac5538f44dfca6d3d4b3967ec45"
+  }
 }
