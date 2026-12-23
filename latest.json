@@ -9,9 +9,9 @@
                                          }
                   },
     "android":  {
-                    "version":  "1.0.7",
-                    "url":  "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.7/BitKidWeDo_1.0.7_universal.apk",
+                    "version":  "1.0.8",
+                    "url":  "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.8/BitKidWeDo_1.0.8_universal.apk",
                     "size":  36543217,
-                    "sha256":  "277ae49705ddfad302fd08f6d1a70f8b65c7da079c74be745965b01e9c633fd6"
+                    "sha256":  "4a7774f434abc965195cd61401773acf9d118b3a3b405e58127ae549c8aa32cc"
                 }
 }
