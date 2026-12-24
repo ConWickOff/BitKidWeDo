@@ -1,16 +1,16 @@
 {
-  "version": "1.0.10",
-  "pub_date": "2026-12-24T08:52:26Z",
+  "version": "1.0.11",
+  "pub_date": "2026-12-24T18:29:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXbmRnbUtvZ2QzU2hoc20waXpSM3JuczhsbGY4bW5VbFFyanp0TW8wQWVrNC94b2w3c2RkYWNSR3FRSk13bVdnb3V0WkZERkNaREQ5aGtIbUY4NS9MVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTAyMzM4CWZpbGU6Qml0S2lkV2VEb18xLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMApOMmg5ZkgwZ0pITGZqZHVMUlhZUFpHd01EakdVQWhwaGYya1JvdlJna2k5a1UwblpEMktQTlFZQ0lSVEJEa1pPSjhsMDhpL3o4V0tFUjErSXE5WVBBQT09Cg==",
-      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.10/BitKidWeDo_1.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNE4xZTZvUllXblJrZWp6UXZneEQ4TXFQR3lrS0JCQWZEY3BOS1dUR01iRG1PUWEzR2NtN1RTbloveEdQOTlOM2tBYksweDMyemRKVDhWU041U1JzUjZnVzR4bGdKU0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM2OTM0CWZpbGU6Qml0S2lkV2VEb18xLjAuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMQp4RUVvSFA1RitmWHNrMENCTW5rR2gzRjI3ZjdsRGlyK3paeFVBNmVLMEtOdS9hQjdFdU42aG9ncFVPYWJwcCs4UkFhTnQwSlFJRzVQYkw5bUcyYU1DUT09Cg==",
+      "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.11/BitKidWeDo_1.0.11_x64-setup.exe"
     }
   },
   "android": {
-    "version": "1.0.10",
-    "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.10/BitKidWeDo_1.0.10_universal.apk",
-    "size": 36865777,
-    "sha256": "d5c98ac0674983a60bf6de35c54057c4283be83ed2f07e4c30374a2ce6509dbb"
+    "version": "1.0.11",
+    "url": "https://github.com/ConWickOff/BitKidWeDo/releases/download/v1.0.11/BitKidWeDo_1.0.11_universal.apk",
+    "size": 36745365,
+    "sha256": "a4c277fe719d46c8be2f53019eaaea4ce4aa17c62357d9fd701d81967eebc98a"
   }
 }
